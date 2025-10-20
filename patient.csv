@@ -1,0 +1,5 @@
+PatientID;Age;Sex;Blood Pressure;Cholesterol;Diagnosis
+1001;45;M;130/85;220;Hypertension
+1002;62;F;145/90;280;Heart Disease
+1003;30;M;120/80;180;Healthy
+...;...;...;...;...;...
